@@ -1,0 +1,44 @@
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-family: 'Arial', sans-serif;
+    --border-radius: 5px;
+    --transition-duration: 0.3s;
+}
+
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cyber-merit-box {
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: background-color var(--transition-duration);
+}
+.cyber-merit-box:hover {
+    background-color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+    .cyber-merit-box {
+        padding: 15px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.cyber-merit-box {
+    animation: fadeIn var(--transition-duration);
+}
